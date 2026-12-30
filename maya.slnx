@@ -1,0 +1,29 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="core/core.vcxproj" Id="aca621ac-e026-41b7-acc1-3c31285c283e" />
+  <Project Path="DirectXMesh/DirectXMesh_Desktop_2022_Win10.vcxproj" Id="6857f086-f6fe-4150-9ed7-7446f1c1c220" />
+  <Project Path="DirectXTex/DirectXTex_GXDK_PC_2022.vcxproj" Id="9e4d1c18-9e5e-4b35-83be-74830b9b3c34">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="maya/forzatech_maya_2023.vcxproj" Id="2daa0d12-e30a-44b9-98ec-148b32f5db50">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="maya/forzatech_maya_2024.vcxproj" Id="6b5a92a4-7f4f-4985-8d8d-4a8f47637764">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="maya/forzatech_maya_2025.vcxproj" Id="015a9699-cbe0-48ac-ace7-384648d635f0">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="maya/forzatech_maya_2026.vcxproj" Id="15149588-8c45-4aa0-8821-b0ea31cf7278">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="maya/forzatech_maya_2027.vcxproj" Id="988787c1-edaf-43c2-a944-9eac4fbe235f">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="maya/forzatech_maya_2028.vcxproj" Id="988787c1-edaf-43c2-a944-9eac4fbe23cc">
+    <Platform Project="x64" />
+  </Project>
+</Solution>

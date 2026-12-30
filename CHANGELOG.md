@@ -6,6 +6,10 @@ Release available for download on [GitHub](https://github.com/fmnext/maya/releas
 
 ## Release History
 
+## <small>2.7.2 (2026-12-30)</small>
+* add/fix DXGI_FORMAT R16_UINT indices support
+* update solution to Visual Studio 2026
+
 ## <small>2.7.1 (2026-06-30)</small>
 * changed api endpoints
 * fix unexpected FM23 tire behavior
